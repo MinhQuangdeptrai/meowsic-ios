@@ -1,0 +1,13 @@
+{
+  "images" : [
+    {
+      "filename" : "donate-qr.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

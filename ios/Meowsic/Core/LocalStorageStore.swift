@@ -665,7 +665,8 @@ final class LocalStorageStore: ObservableObject {
                 pendingSync: true
             )
         } else {
-            existing?.email = email.isEmpty ? (existing?.email ?? "") : email
+            let currentEmail = existing?.email ?? ""
+            existing?.email = email.isEmpty ? currentEmail : email
             if !displayName.isEmpty && existing?.displayName.isEmpty == true { existing?.displayName = displayName }
             if !avatarUrl.isEmpty && existing?.avatar.isEmpty == true { existing?.avatar = avatarUrl }
             existing?.isGoogleAccount = true
